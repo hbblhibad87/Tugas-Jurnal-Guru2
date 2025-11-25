@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../xampp/htdocs/Jawa"
+		},
+		{
+			"path": "../../xampp/htdocs/smkantartika1SDJ"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "smkantartika1SDJ"
+	}
+}
